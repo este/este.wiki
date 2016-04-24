@@ -2,4 +2,5 @@
 
 - editorconfig
 - react
-- sort-lines
+- ~~sort-lines~~ (sorted `import` do not follow how the project is written)
+- lines
