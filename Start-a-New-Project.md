@@ -3,7 +3,7 @@ There are generally two options how to start a new project and keep it up to dat
 * [Clone the Este repository and keep it as a remote](#clone-the-este-repository-and-keep-it-as-remote)
 
 # Copying and discarding history
-Just download the repository as a ZIP archive, run `git init` and commit all the files in initial commit. Or clone it and delete the `.git` folder. Add last Este synced commit SHA in the readme file.
+Just download the repository as a ZIP archive, run `git init` and commit all the files in initial commit. Or clone it and delete the `.git` folder. Add Este commit SHA to the readme file, so you can sync your project with Este manually later.
 
 ## Pros
 - The history of your repository will not be cluttered with commits of people outside of your team.
