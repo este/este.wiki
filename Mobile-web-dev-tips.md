@@ -1,3 +1,3 @@
 - Use real device and wifi IP address, e.g. 10.0.1.3:8000
 - To test embedded Safari, for example web app in Facebook internal browser, just create private status with aforementioned URL
-- https://github.com/google/ios-webkit-debug-proxy
+- https://stackoverflow.com/questions/11262236/ios-remote-debugging/22047495#22047495
