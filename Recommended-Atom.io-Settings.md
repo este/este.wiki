@@ -3,6 +3,7 @@ Recommended packages
 - editorconfig
 - sort-lines
 - language-babel
+- highlight-selected
 - ...?
 
 Settings
