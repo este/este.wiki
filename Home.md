@@ -4,11 +4,3 @@
 * [Overview Of Este Architecture](https://github.com/este/este/wiki/Overview-Of-Este-Architecture)
 * [Bootstrap Integration](https://github.com/este/este/wiki/Bootstrap-Integration)
 * [Docker](https://github.com/este/este/wiki/Docker)
-
-## Tips
-
-* [Recommended React Components](https://github.com/este/este/wiki/Recommended-React-Components)
-* [Recommended Atom.io Settings](https://github.com/este/este/wiki/Recommended-Atom.io-Settings)
-* [Recommended Sublime Text 3 Settings](https://github.com/este/este/wiki/Recommended-Sublime-Text-3-settings)
-* [Useful links](https://github.com/este/este/wiki/Useful-links)
-* [Useful Node Modules](https://github.com/este/este/wiki/Useful-Node-Modules)
