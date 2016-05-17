@@ -1,3 +1,7 @@
+## Deprecated.
+
+Use [Atom](https://atom.io). Sublimetext is nice and all, but Atom is its successor.
+
 ##Packages
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Babel](https://github.com/babel/babel-sublime)
