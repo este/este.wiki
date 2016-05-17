@@ -2,6 +2,7 @@ Recommended packages
 
 - editorconfig
 - sort-lines
+- language-babel
 - ...?
 
 Settings
