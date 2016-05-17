@@ -12,7 +12,7 @@ Settings
 - Indent code, https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
 
 ```
-// 1em padding-left to the gutter.
+// 1em padding-left to the scroll-view.
 atom-text-editor::shadow .scroll-view {
   padding-left: 1em;
 }
