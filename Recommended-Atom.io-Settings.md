@@ -11,3 +11,4 @@ Settings
 Todos
 
 - Find nice theme and syntax.
+- describe how and why use http://nuclide.io/
