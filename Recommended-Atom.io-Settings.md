@@ -1,7 +1,7 @@
 Recommended packages
 
 - editorconfig
-- sort-lines
+- sort-lines, use `Sort Lines: Natural`
 - language-babel
 - highlight-selected
 - todo-show
