@@ -4,6 +4,7 @@ Recommended packages
 - sort-lines
 - language-babel
 - highlight-selected
+- todo-show
 - ...?
 
 Settings
