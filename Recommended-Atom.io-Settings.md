@@ -1,12 +1,12 @@
 Recommended packages
 
 - editorconfig
-- sort-lines?
+- sort-lines
 - ...?
 
-Consider
+Settings
 
-- http://blog.atom.io/2016/03/17/atom-1-6-and-1-7-beta.html#pending-pane-items
+- monaco, 16, enable scroll past end, hide line numbers, 
 
 Todos
 
