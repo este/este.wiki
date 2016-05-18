@@ -19,6 +19,10 @@ atom-text-editor::shadow .scroll-view {
 }
 ```
 
+Tips
+
+- type `log` then press tab. Yes, no more typing console.log
+
 Todos
 
 - Find nice theme and syntax.
