@@ -4,12 +4,13 @@ Recommended packages
 - sort-lines, use `Sort Lines: Natural`
 - language-babel
 - highlight-selected
+- lang-bolt (For Firebase awesome Bolt)
 - todo-show
 - ...?
 
 Settings
 
-- monaco, 16, enable scroll past end, hide line numbers
+- monaco, 18, enable scroll past end, hide line numbers
 - indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
 
 ```
