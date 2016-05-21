@@ -6,6 +6,7 @@ Recommended packages
 - highlight-selected
 - lang-bolt (For Firebase awesome Bolt)
 - todo-show
+- beautify
 - ...?
 
 Settings
