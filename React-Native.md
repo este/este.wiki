@@ -3,6 +3,7 @@
 2. register yourself as Apple developer
 3. read iOS Human Interface Guidelines
 4. check react-native UIExplorer example
+5. read [makeitopen.com](http://makeitopen.com)
 
 ### How to deliver beta app to testers
 - Exporting Your App for Testing (iOS, tvOS, watchOS)
@@ -28,10 +29,8 @@
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox
 - https://chriswrightdesign.com/experiments/using-flexbox-today/
 
-## Usefulness
-- https://github.com/aerofs/react-native-auto-updater
-
 ## Links
+- https://github.com/aerofs/react-native-auto-updater
 - https://blog.nativebase.io/adding-third-party-native-modules-using-react-native-cbcb9e3786ba#.iclri9tot
 - https://medium.com/call-stack/login-users-with-facebook-in-react-native-4b230b847899
 - https://medium.com/@dabit3/react-native-navigator-navigating-like-a-pro-in-react-native-3cb1b6dc1e30#.o0ciz65hz
