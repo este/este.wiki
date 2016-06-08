@@ -2,7 +2,7 @@
 1. install Xcode
 2. register yourself as Apple developer
 3. read iOS Human Interface Guidelines
-4. check react-native UIExplorer example
+4. check react-native UIExplorer examples
 5. read [makeitopen.com](http://makeitopen.com)
 
 ### How to deliver beta app to testers
@@ -12,22 +12,23 @@
 - https://weluse.de/blog/react-native-deployment-with-fastlane.html
 
 ### Tips
+- Is animation super slow? Check simulator - debug - slow animation toggle
 - To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well. Remember to comment right jsCodeLocation in AppDelegate.m
 - To distribute app via HockeyApp, archive it with active scheme device set to Generic iOS device.
 - Use user registered as Apple developer. Personal xy doesn't work.
 - Every device has to be manually added to list of allowed devices, then app must be exported and deployed again.
 - Once `.ipa` file is generated, drag and drop it to HockeyApp.
 - For some reason, dead code removal for production must be disabled, otherwise tests broke the build.
-- Disable device orientation landscape, it's rarely useful and can confuse users.
+- Disable device orientation landscape, it's rarely useful and will confuse users.
 
 ## Flexbox
-- Learning flexbox is fun!
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox
+- Learning flexbox
    - http://flexboxfroggy.com
    - http://flexboxin5.com 
    - http://www.flexboxdefense.com/
 - http://moduscreate.com/react-native-layout-system
 - http://moduscreate.com/aligning-children-using-flexbox-in-react-native/
-- https://css-tricks.com/snippets/css/a-guide-to-flexbox
 - https://chriswrightdesign.com/experiments/using-flexbox-today/
 
 ## Links
@@ -53,13 +54,6 @@ Check React Art, it's awesome. We can animate SVG easily via Animated.
 - spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
 
 ## How to install react-native-fbsdk
-It can be tricky, but following instalation steps carefully helps :-)
-- https://github.com/facebook/react-native-fbsdk#option-using-the-provided-xcode-projects
-- https://developers.facebook.com/docs/ios/getting-started
-- 6. Connect Application Delegate, paste first snippet right before return YES, second anywhere.
-- remember to set target to 9.0 and all recommended plist values
-- https://github.com/facebook/react-native/issues/1563
-- http://facebook.github.io/react-native/docs/linking-libraries-ios.html with step 3 as well
-
-## Tips
-- Is animation super slow? Check simulator - debug - slow animation toggle ;)
+Can be tricky, but following installation steps carefully helps :-)
+- https://github.com/facebook/react-native-fbsdk
+- As for Application Delegate, paste first snippet right before return YES, second anywhere. https://gist.github.com/steida/244173bb957e4d6600bbb38b8ee0ad4a
