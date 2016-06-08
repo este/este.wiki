@@ -8,6 +8,7 @@ Recommended packages
 - todo-show
 - beautify
 - autocomplete-paths
+- color-picker
 - ...?
 
 Settings
