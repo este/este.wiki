@@ -17,8 +17,8 @@
 - Use user registered as Apple developer. Personal xy doesn't work.
 - Every device has to be manually added to list of allowed devices, then app must be exported and deployed again.
 - Once `.ipa` file is generated, drag and drop it to HockeyApp.
-- For some reason, dead code removal for production must be disabled, otherwise tests broke build.
-- Disable device orientation landscape, it's rarely useful and will not confuse users.
+- For some reason, dead code removal for production must be disabled, otherwise tests broke the build.
+- Disable device orientation landscape, it's rarely useful and can confuse users.
 
 ## Flexbox
 - Learning flexbox is fun!
