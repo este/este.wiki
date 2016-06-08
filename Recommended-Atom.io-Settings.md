@@ -7,6 +7,7 @@ Recommended packages
 - lang-bolt (For Firebase awesome Bolt)
 - todo-show
 - beautify
+- autocomplete-paths
 - ...?
 
 Settings
