@@ -2,6 +2,9 @@ The goal: Nice UX workflow for offline universal apps.
 
 THIS IS DRAFT
 
+- App is fully usable offline showing cached data, command actions must ask user for online or can be queued (for pushes like new todo item etc.) to be synced later easily when the app is online
+- App distinguishes between no net and no auth
+- When app is going to be online, Firebase should update all waiting queries, and we can enforce component rerendering via queryFirebase key
 - Este app uses localStorage / AsyncStorage so we can store anything locally
 - Login should be lazy for apps like eshops (we don't need user profile) and eager for personal apps (we need user profile)
 - Firebase 3 authentication no longer persists the access token, Este app persists it instead. https://firebase.google.com/support/guides/firebase-web#get_the_access_token_numbered
