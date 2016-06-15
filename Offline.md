@@ -3,7 +3,7 @@ The goal: Nice UX workflow for offline universal apps.
 THIS IS DRAFT
 
 - Este app uses localStorage / AsyncStorage so we can store anything locally
-- Firebase 3 authentication no longer persists the access token, Este app persists it instead in storage
+- Firebase 3 authentication no longer persists the access token, Este app persists it instead. https://firebase.google.com/support/guides/firebase-web#get_the_access_token_numbered
 - users/viewer is persisted in storage as well, so when the app is loaded offline, the viewer is loaded
 - online / offline status is stored in app state
 - offline firebase query does nothing (by Firebase design)
