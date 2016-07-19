@@ -22,14 +22,8 @@
 - Disable device orientation landscape, it's rarely useful and will confuse users.
 
 ## Flexbox
-- https://css-tricks.com/snippets/css/a-guide-to-flexbox
-- Learning flexbox
-   - http://flexboxfroggy.com
-   - http://flexboxin5.com 
-   - http://www.flexboxdefense.com/
-- http://moduscreate.com/react-native-layout-system
-- http://moduscreate.com/aligning-children-using-flexbox-in-react-native/
-- https://chriswrightdesign.com/experiments/using-flexbox-today/
+- http://facebook.github.io/react-native/docs/style.html
+- https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6#.445ilf1e7
 
 ## Links
 - https://github.com/aerofs/react-native-auto-updater
