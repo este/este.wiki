@@ -26,8 +26,4 @@ atom-text-editor::shadow .scroll-view {
 Tips
 
 - type `log` then press tab. Yes, no more typing console.log
-
-Todos
-
-- Find nice theme and syntax.
-- describe how and why use http://nuclide.io/
+- use https://nuclide.io/docs/quick-start/getting-started for the React Native development
