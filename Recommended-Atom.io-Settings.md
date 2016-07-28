@@ -9,6 +9,7 @@ Recommended packages
 - beautify
 - autocomplete-paths
 - color-picker
+- ava
 - ...?
 
 Settings
