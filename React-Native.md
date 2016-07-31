@@ -14,7 +14,7 @@
 
 ### Tips
 - Is animation super slow? Check simulator - debug - slow animation toggle
-- To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well. Remember to comment right jsCodeLocation in AppDelegate.m
+- To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well.
 - To distribute app via HockeyApp, archive it with active scheme device set to Generic iOS device.
 - Use user registered as Apple developer. Personal xy doesn't work.
 - Every device has to be manually added to list of allowed devices, then app must be exported and deployed again.
