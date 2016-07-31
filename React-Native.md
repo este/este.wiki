@@ -3,8 +3,9 @@
 2. register yourself as Apple developer
 3. read iOS Human Interface Guidelines
 4. check react-native UIExplorer examples
-5. ...
-6. Profit! :-)
+5. www.raywenderlich.com/127936/submit-an-app-part-1
+6. ...
+7. Profit! :-)
 
 ### How to deliver beta app to testers
 - Exporting Your App for Testing (iOS, tvOS, watchOS)
