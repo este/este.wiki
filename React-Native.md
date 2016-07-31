@@ -1,11 +1,10 @@
-## iOS
-1. install Xcode
-2. register yourself as Apple developer
-3. read iOS Human Interface Guidelines
-4. check react-native UIExplorer examples
-5. www.raywenderlich.com/127936/submit-an-app-part-1
-6. ...
-7. Profit! :-)
+## Getting Started
+1. read [React Native](https://facebook.github.io/react-native/) Getting Started
+2. learn [iOS Human Interface Guidelines](https://developer.apple.com/ios/human-interface-guidelines/) and [Material design](https://material.google.com)
+3. check react-native UIExplorer examples
+4.
+  - iOS: www.raywenderlich.com/127936/submit-an-app-part-1
+  - Android: 
 
 ### How to deliver beta app to testers
 - Exporting Your App for Testing (iOS, tvOS, watchOS)
