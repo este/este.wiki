@@ -2,17 +2,10 @@
 1. read [React Native](https://facebook.github.io/react-native/) Getting Started
 2. learn [iOS Human Interface Guidelines](https://developer.apple.com/ios/human-interface-guidelines/) and [Material design](https://material.google.com)
 3. check react-native UIExplorer examples
-4.
-  - iOS: www.raywenderlich.com/127936/submit-an-app-part-1
-  - Android: 
 
-### How to deliver beta app to testers
-- Exporting Your App for Testing (iOS, tvOS, watchOS)
-- http://facebook.github.io/react-native/docs/running-on-device-ios.html#content
-- http://hockeyapp.net - more powerfull than testflight
-- https://weluse.de/blog/react-native-deployment-with-fastlane.html
-
-### Tips
+### iOS Tips
+- www.raywenderlich.com/127936/submit-an-app-part-1
+- http://hockeyapp.net
 - Is animation super slow? Check simulator - debug - slow animation toggle
 - To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well.
 - To distribute app via HockeyApp, archive it with active scheme device set to Generic iOS device.
@@ -47,9 +40,4 @@
 Check React Art, it's awesome. We can animate SVG easily via Animated.
 - http://browniefed.com/blog/2015/05/03/getting-react-art-running-on-react-native/
 - http://browniefed.com
-- spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
-
-## How to install react-native-fbsdk
-Can be tricky, but following installation steps carefully helps :-)
-- https://github.com/facebook/react-native-fbsdk
-- As for Application Delegate, paste first snippet right before return YES, second anywhere. https://gist.github.com/steida/244173bb957e4d6600bbb38b8ee0ad4a
+- spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper
