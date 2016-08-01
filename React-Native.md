@@ -4,6 +4,7 @@
 3. check react-native UIExplorer examples
 
 ### iOS Tips
+- `gulp ios`
 - www.raywenderlich.com/127936/submit-an-app-part-1
 - http://hockeyapp.net
 - Is animation super slow? Check simulator - debug - slow animation toggle
@@ -16,10 +17,12 @@
 - Disable device orientation landscape, it's rarely useful and will confuse users.
 
 ### Android Tips
-- brew install android-platform-tools (it registers adb to PATH btw)
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
 - follow IDE console tips
+- brew install android-platform-tools (it registers adb to PATH btw)
+- run emulator from Android Studio - tool - Android - AVD manager
+- `gulp android`
 - To set development / production mode: TODO
 - http://tech.taskrabbit.com/blog/2016/04/02/reflecting-on-react-native-android/
 
