@@ -15,7 +15,7 @@
 - For some reason, dead code removal for production must be disabled, otherwise tests broke the build.
 - Disable device orientation landscape, it's rarely useful and will confuse users.
 
-### iOS Tips
+### Android Tips
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
 
