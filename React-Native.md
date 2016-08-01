@@ -16,6 +16,7 @@
 - Disable device orientation landscape, it's rarely useful and will confuse users.
 
 ### Android Tips
+- brew install android-platform-tools (it registers adb to PATH btw)
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
 - follow IDE console tips
