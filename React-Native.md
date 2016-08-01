@@ -18,6 +18,7 @@
 ### Android Tips
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
+- follow IDE tips
 
 ## Flexbox
 - http://facebook.github.io/react-native/docs/style.html
