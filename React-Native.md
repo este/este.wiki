@@ -7,7 +7,7 @@
 - www.raywenderlich.com/127936/submit-an-app-part-1
 - http://hockeyapp.net
 - Is animation super slow? Check simulator - debug - slow animation toggle
-- To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well.
+- To set development / production mode, open XCode product - scheme - edit scheme.
 - To distribute app via HockeyApp, archive it with active scheme device set to Generic iOS device.
 - Use user registered as Apple developer. Personal xy doesn't work.
 - Every device has to be manually added to list of allowed devices, then app must be exported and deployed again.
@@ -19,6 +19,7 @@
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
 - follow IDE console tips
+- To set development / production mode, cd android && ./gradlew assembleRelease
 - http://tech.taskrabbit.com/blog/2016/04/02/reflecting-on-react-native-android/
 
 ## Flexbox
