@@ -19,7 +19,7 @@
 - open tools - android - AVD Manager, add device
 - open tools - android - SDK Manager, add missing SDK's
 - follow IDE console tips
-- To set development / production mode: 
+- To set development / production mode: TODO
 - http://tech.taskrabbit.com/blog/2016/04/02/reflecting-on-react-native-android/
 
 ## Flexbox
