@@ -15,6 +15,10 @@
 - For some reason, dead code removal for production must be disabled, otherwise tests broke the build.
 - Disable device orientation landscape, it's rarely useful and will confuse users.
 
+### iOS Tips
+- open tools - android - AVD Manager, add device
+- open tools - android - SDK Manager, add missing SDK's
+
 ## Flexbox
 - http://facebook.github.io/react-native/docs/style.html
 - https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6#.445ilf1e7
