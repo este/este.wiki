@@ -21,6 +21,7 @@
 - open tools - android - SDK Manager, add missing SDK's
 - follow IDE console tips
 - brew install android-platform-tools (it registers adb to PATH btw)
+- lsusb command for Mac OS X https://github.com/jlhonora/lsusb
 - run emulator from Android Studio - tool - Android - AVD manager
 - `gulp android`
 - To set development / production mode: TODO
