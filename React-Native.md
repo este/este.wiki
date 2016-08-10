@@ -2,6 +2,7 @@
 1. read [React Native](https://facebook.github.io/react-native/) Getting Started
 2. learn [iOS Human Interface Guidelines](https://developer.apple.com/ios/human-interface-guidelines/) and [Material design](https://material.google.com)
 3. check react-native UIExplorer examples
+4. install [nuclide](https://nuclide.io/)
 
 ### iOS Tips
 - `gulp ios`
