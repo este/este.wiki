@@ -1,5 +1,7 @@
 UPDATE: There is also simpler options for SCSS only. Check https://github.com/steida/vetoapp/blob/master/src/browser/app/App.scss
 
+UPDATE2: Check https://github.com/jxnblk/rebass, this is the future.
+
 There are - like always with computer science - multiple ways to integrate Bootstrap in your project.
 
 The easiest one probably being by referencing both needed resources:
