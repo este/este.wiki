@@ -29,3 +29,6 @@ Other
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://www.restapitutorial.com/
 - http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
+
+Styling
+- http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
