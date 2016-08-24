@@ -32,4 +32,4 @@ Other
 
 Styling
 - http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
-- medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6
+- https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6#.3oxufpczp
