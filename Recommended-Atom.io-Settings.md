@@ -24,8 +24,12 @@ atom-text-editor::shadow .scroll-view {
 }
 ```
 
+Nuclide Settings
+
+- Enable flow-bin to use local flow instead of the global
+- Disable nuclide-debugger feature to hide its gutter if you don't need it
+
 Tips
 
 - type `log` then press tab. Yes, no more typing console.log
 - use https://nuclide.io/docs/quick-start/getting-started for the React Native development
-- Enable flow-bin in Nuclide plugin settings
