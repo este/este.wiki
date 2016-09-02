@@ -1,16 +1,19 @@
 Recommended packages
 
+The must
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
 - language-babel
 - highlight-selected
-- lang-bolt (For Firebase awesome Bolt)
-- todo-show
 - beautify
 - autocomplete-paths
+
+The optional
+- lang-bolt (For awesome Firebase Bolt)
+- todo-show
 - color-picker
 - ava
-- ...?
+- linter-eslint
 
 Settings
 
