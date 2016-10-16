@@ -13,6 +13,11 @@ Functional stuff
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 
+Reactive Extensions
+- http://reactivex.io/rxjs/
+- https://www.learnrxjs.io/
+- https://redux-observable.js.org
+
 Languages
 
 - http://blog.ploeh.dk/2015/04/13/less-is-more-language-features/
