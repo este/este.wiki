@@ -12,7 +12,6 @@ Functional stuff
 - http://blog.jenkster.com/2015/12/which-programming-languages-are-functional.html
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
-- https://medium.com/@benlesh/learning-observable-by-building-observable-d5da57405d87#.mtuii5rta
 
 Reactive Extensions
 - http://reactivex.io/rxjs/
@@ -20,6 +19,7 @@ Reactive Extensions
 - https://redux-observable.js.org
 - http://paqmind.com/posts/rxjs-error-and-completed-events-demystified/
 - The introduction to Reactive Programming you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+- https://medium.com/@benlesh/learning-observable-by-building-observable-d5da57405d87
 
 Languages
 
