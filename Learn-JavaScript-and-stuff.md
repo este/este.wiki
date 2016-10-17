@@ -18,6 +18,7 @@ Reactive Extensions
 - https://www.learnrxjs.io/
 - https://redux-observable.js.org
 - http://paqmind.com/posts/rxjs-error-and-completed-events-demystified/
+- The introduction to Reactive Programming you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 Languages
 
