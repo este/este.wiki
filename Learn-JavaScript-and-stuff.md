@@ -13,7 +13,7 @@
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 
-## Reactive Programming, ReactiveX, Observable
+## Reactive Programming
 
 - http://reactivex.io/rxjs/
 - https://www.learnrxjs.io/
