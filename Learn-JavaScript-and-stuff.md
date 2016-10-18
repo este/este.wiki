@@ -1,9 +1,9 @@
-JavaScript books
+## JavaScript books
 
 - http://exploringjs.com
 - https://leanpub.com/javascriptallongesix
 
-Functional stuff
+## Functional stuff
 
 - http://blog.ploeh.dk/2014/03/10/solid-the-next-step-is-functional/
 - https://github.com/DrBoolean/mostly-adequate-guide
@@ -13,7 +13,7 @@ Functional stuff
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 
-Reactive Programming, ReactiveX, Observable
+## Reactive Programming, ReactiveX, Observable
 
 - http://reactivex.io/rxjs/
 - https://www.learnrxjs.io/
@@ -24,23 +24,23 @@ Reactive Programming, ReactiveX, Observable
 - https://medium.com/@benlesh/rxjs-dont-unsubscribe-6753ed4fda87
 - https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339
 
-Languages
+## Languages
 
 - http://blog.ploeh.dk/2015/04/13/less-is-more-language-features/
 - http://blog.ploeh.dk/2015/11/13/null-has-no-type-but-maybe-has/
 
-Testing
+## Testing
 
 - https://blog.algolia.com/how-we-unit-test-react-components-using-expect-jsx/
 - http://misko.hevery.com/code-reviewers-guide/flaw-brittle-global-state-singletons/
 - http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
 - http://misko.hevery.com/2008/08/17/singletons-are-pathological-liars
 
-Other
+## Other
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://www.restapitutorial.com/
 - http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 
-Styling
+## Styling
 - http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
-- https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6#.3oxufpczp
+- https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6
