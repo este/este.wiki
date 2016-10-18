@@ -23,6 +23,7 @@
 - https://medium.com/@benlesh/learning-observable-by-building-observable-d5da57405d87
 - https://medium.com/@benlesh/rxjs-dont-unsubscribe-6753ed4fda87
 - https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339
+- https://taylorhakes.com/posts/improve-redux-with-redux-observable/
 
 ## Languages
 
