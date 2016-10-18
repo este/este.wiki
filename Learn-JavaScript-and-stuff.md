@@ -13,7 +13,8 @@ Functional stuff
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 
-Reactive Extensions
+Reactive Programming, ReactiveX, Observable
+
 - http://reactivex.io/rxjs/
 - https://www.learnrxjs.io/
 - https://redux-observable.js.org
@@ -21,6 +22,7 @@ Reactive Extensions
 - The introduction to Reactive Programming you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 - https://medium.com/@benlesh/learning-observable-by-building-observable-d5da57405d87
 - https://medium.com/@benlesh/rxjs-dont-unsubscribe-6753ed4fda87
+- https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339#.gsjf9cgha
 
 Languages
 
