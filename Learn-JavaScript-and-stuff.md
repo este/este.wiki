@@ -25,6 +25,7 @@
 - https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339
 - https://taylorhakes.com/posts/improve-redux-with-redux-observable/
 - http://www.robinwieruch.de/redux-observable-rxjs/
+- https://www.sitepoint.com/rxjs-functions-with-examples/
 
 ## Languages
 
