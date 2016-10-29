@@ -1,3 +1,7 @@
+## JavaScript dev
+
+- https://github.com/verekia/js-stack-from-scratch
+
 ## JavaScript books
 
 - http://exploringjs.com
