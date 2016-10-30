@@ -10,10 +10,7 @@ The must
 
 The optional
 - lang-bolt (For awesome Firebase Bolt)
-- todo-show
 - color-picker
-- ava
-- linter-eslint
 
 Settings
 
@@ -30,7 +27,7 @@ atom-text-editor::shadow .scroll-view {
 Nuclide Settings
 
 - Enable flow-bin to use local flow instead of the global
-- Disable nuclide-debugger feature to hide its gutter if you don't need it
+- Disable nuclide-debugger (Nuclide - Use) feature to hide its gutter if you don't need it
 
 Tips
 
