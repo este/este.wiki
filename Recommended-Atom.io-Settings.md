@@ -18,10 +18,12 @@ Settings
 - Scroll Past End
 - indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
 
-```
-// 1em padding-left to the scroll-view.
-atom-text-editor::shadow .scroll-view {
+```css
+atom-text-editor {
+  /* 1em padding-left to the scroll-view */
   padding-left: 1em;
+  /* improve font look for non retina displays in macOS */
+  -webkit-font-smoothing: antialiased;
 }
 ```
 
