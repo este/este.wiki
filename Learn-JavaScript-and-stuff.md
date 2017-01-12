@@ -39,7 +39,6 @@
 
 ## Testing
 
-- https://blog.algolia.com/how-we-unit-test-react-components-using-expect-jsx/
 - http://misko.hevery.com/code-reviewers-guide/flaw-brittle-global-state-singletons/
 - http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
 - http://misko.hevery.com/2008/08/17/singletons-are-pathological-liars
