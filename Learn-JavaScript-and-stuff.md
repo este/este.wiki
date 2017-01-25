@@ -19,6 +19,7 @@
 
 ## Reactive Programming
 
+- https://medium.com/@benlesh/promise-cancellation-is-dead-long-live-promise-cancellation-c6601f1f5082
 - http://reactivex.io/rxjs/
 - https://www.learnrxjs.io/
 - https://redux-observable.js.org
