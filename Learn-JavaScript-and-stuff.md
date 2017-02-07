@@ -32,6 +32,7 @@
 - http://www.robinwieruch.de/redux-observable-rxjs/
 - https://www.sitepoint.com/rxjs-functions-with-examples/
 - https://xgrommx.github.io/rx-book/content/getting_started_with_rxjs/creating_and_querying_observable_sequences/error_handling.html
+- https://medium.com/kevin-salters-blog/writing-epic-unit-tests-bd85f05685b#.6haigcufs
 
 ## Languages
 
