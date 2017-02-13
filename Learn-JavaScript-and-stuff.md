@@ -16,6 +16,7 @@
 - http://blog.jenkster.com/2015/12/which-programming-languages-are-functional.html
 - https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
+- https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53#.iisfo26vu
 
 ## Reactive Programming
 
