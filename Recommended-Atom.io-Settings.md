@@ -1,6 +1,7 @@
 Recommended packages
 
 The must
+- prettier, enable format on save
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
 - language-babel
