@@ -19,6 +19,7 @@
 - [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 - https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53#.iisfo26vu
 - Functional architecture - The pits of success - Mark Seemann https://vimeo.com/180287057
+- https://jcouyang.gitbooks.io/functional-javascript/content/en/functor_&_monad/monad.html
 
 ## Reactive Programming
 
