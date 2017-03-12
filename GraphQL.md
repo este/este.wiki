@@ -1,3 +1,4 @@
+- https://dev-blog.apollodata.com/why-graphql-is-the-future-3bec28193807
 - http://graphql.org
 - https://www.learnapollo.com
 - http://dev.apollodata.com
