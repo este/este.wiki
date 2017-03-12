@@ -1,2 +1,2 @@
-- http://graphql.org/
-- https://www.learnapollo.com/
+- http://graphql.org
+- https://www.learnapollo.com
