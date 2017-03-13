@@ -1,5 +1,6 @@
 - https://dev-blog.apollodata.com/why-graphql-is-the-future-3bec28193807
 - http://graphql.org
+- https://dev-blog.apollodata.com/the-anatomy-of-a-graphql-query-6dffa9e9e747
 - https://www.learnapollo.com
 - http://dev.apollodata.com
 - https://www.graph.cool/docs
