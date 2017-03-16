@@ -1,6 +1,5 @@
 Recommended packages
 
-The must
 - prettier, enable format on save
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
@@ -9,8 +8,10 @@ The must
 - beautify
 - autocomplete-paths
 
-The optional
-- lang-bolt (For awesome Firebase Bolt)
+https://twitter.com/jevakallio/status/842423607133364224
+
+Optional
+- lang-bolt (For Firebase Bolt)
 - color-picker
 
 Settings
