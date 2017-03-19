@@ -20,6 +20,7 @@
 - https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53#.iisfo26vu
 - Functional architecture - The pits of success - Mark Seemann https://vimeo.com/180287057
 - https://jcouyang.gitbooks.io/functional-javascript/content/en/functor_&_monad/monad.html
+- https://tech.evojam.com/2016/03/21/practical-intro-to-monads-in-javascript-either/
 
 ## Reactive Programming
 
