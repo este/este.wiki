@@ -5,20 +5,16 @@ Recommended packages
 - sort-lines, use `Sort Lines: Natural`
 - language-babel
 - highlight-selected
-- beautify
 - autocomplete-paths
 
 https://twitter.com/jevakallio/status/842423607133364224
-
-Optional
-- lang-bolt (For Firebase Bolt)
-- color-picker
 
 Settings
 
 - monaco, 18, enable scroll past end, hide line numbers
 - Scroll Past End
 - indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
+- Use custom title bar
 
 ```css
 atom-text-editor {
