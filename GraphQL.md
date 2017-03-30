@@ -5,3 +5,4 @@
 - https://www.learnapollo.com
 - http://dev.apollodata.com
 - https://www.graph.cool/docs
+- https://dev-blog.apollodata.com/apollo-client-1-0-a-flexible-community-focused-javascript-graphql-client-2253b90e6c84
