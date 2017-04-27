@@ -56,5 +56,5 @@
 - http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 
 ## Styling
-- http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
+- https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc
 - https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6
