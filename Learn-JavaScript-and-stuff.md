@@ -11,6 +11,7 @@
 ## Functional stuff
 
 - http://blog.ploeh.dk/2014/03/10/solid-the-next-step-is-functional/
+- https://www.youtube.com/watch?v=US8QG9I1XW0
 - https://github.com/DrBoolean/mostly-adequate-guide
 - [Functional programming design patterns by Scott Wlaschin](https://vimeo.com/113588389)
 - http://fr.umio.us/why-ramda and http://fr.umio.us/the-philosophy-of-ramda/
