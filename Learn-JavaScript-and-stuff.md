@@ -22,6 +22,8 @@
 - Functional architecture - The pits of success - Mark Seemann https://vimeo.com/180287057
 - https://jcouyang.gitbooks.io/functional-javascript/content/en/functor_&_monad/monad.html
 - https://tech.evojam.com/2016/03/21/practical-intro-to-monads-in-javascript-either/
+- https://github.com/ramda/ramda/wiki/What-Function-Should-I-Use%3F
+- https://github.com/ramda/ramda/wiki/Cookbook
 
 ## Reactive Programming
 
