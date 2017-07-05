@@ -12,10 +12,9 @@ https://twitter.com/jevakallio/status/842423607133364224
 
 Settings
 
-- monaco, 18, enable scroll past end, hide line numbers
-- Scroll Past End
+- monaco, 16, enable scroll past end, hide line numbers
 - indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
-- Use custom title bar
+- hide title bar
 
 ```css
 atom-text-editor {
@@ -29,7 +28,7 @@ atom-text-editor {
 Nuclide Settings
 
 - Enable flow-bin to use local flow instead of the global
-- Disable nuclide-debugger (Nuclide - Use) feature to hide its gutter if you don't need it
+- set Nuclide-file-tree
 
 Tips
 
