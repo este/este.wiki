@@ -8,8 +8,6 @@ Recommended packages
 - autocomplete-paths
 - language-graphql
 
-https://twitter.com/jevakallio/status/842423607133364224
-
 Settings
 
 - monaco, 16, enable scroll past end, hide line numbers
