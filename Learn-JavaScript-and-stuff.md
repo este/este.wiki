@@ -1,6 +1,6 @@
 ## JavaScript dev
 
-- https://medium.com/me/stories/public
+- https://medium.com/@steida/
 - https://speakerdeck.com/jfairbank/devnexus-2017-the-rise-of-async-javascript
 - http://goldbergyoni.com/checklist-best-practice-of-node-js-in-production/
 
