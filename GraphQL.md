@@ -1,8 +1,7 @@
-- https://dev-blog.apollodata.com/why-graphql-is-the-future-3bec28193807
 - http://graphql.org
-- https://dev-blog.apollodata.com/the-anatomy-of-a-graphql-query-6dffa9e9e747
+- https://facebook.github.io/relay/docs/relay-modern.html
+- https://www.graph.cool/docs/tutorials/relay-modern-getting-started-woodito7ug/#4.-adding-and-deleting-posts
 - https://www.graph.cool/docs/faq/tips-and-tricks-graphql-playground-ook6luephu
-- https://www.learnapollo.com
-- http://dev.apollodata.com
-- https://www.graph.cool/docs
-- https://dev-blog.apollodata.com/apollo-client-1-0-a-flexible-community-focused-javascript-graphql-client-2253b90e6c84
+
+- https://github.com/robrichard/relay-modern-isomorphic-example
+- http://www.fashionablenonsense.com/relay-todomvc/#/
