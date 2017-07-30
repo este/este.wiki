@@ -16,8 +16,8 @@ Settings
 
 ```css
 atom-text-editor {
-  /* 1em padding-left to the scroll-view */
-  padding-left: 1em;
+  /* some themes need 1em padding-left to the scroll-view */
+  /* padding-left: 1em; */
   /* improve font look for non retina displays in macOS */
   -webkit-font-smoothing: antialiased;
 }
