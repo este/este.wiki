@@ -11,8 +11,9 @@ Recommended packages
 Settings
 
 - monaco, 16, enable scroll past end, hide line numbers
-- indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
+- you can indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
 - hide title bar
+- http://jamesgecko.com/disable-code-folding-in-atom/
 
 ```css
 atom-text-editor {
