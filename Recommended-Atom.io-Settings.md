@@ -16,13 +16,16 @@ Settings
 - http://jamesgecko.com/disable-code-folding-in-atom/
 
 ```css
+// style the background and foreground colors on the atom-text-editor-element itself
 atom-text-editor {
-  /* some themes need 1em padding-left to the scroll-view */
-  /* padding-left: 1em; */
-  /* improve font look for non retina displays in macOS */
+  // color: white;
+  // background-color: hsl(180, 24%, 12%);
   -webkit-font-smoothing: antialiased;
 }
-```
+// Disable code folding margin
+atom-text-editor .gutter .line-number .icon-right {
+  display: none;
+}```
 
 Nuclide Settings
 
