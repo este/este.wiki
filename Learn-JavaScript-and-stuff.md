@@ -11,6 +11,7 @@
 
 ## Functional stuff
 
+- http://www.lihaoyi.com/post/WhatsFunctionalProgrammingAllAbout.html
 - http://blog.ploeh.dk/2014/03/10/solid-the-next-step-is-functional/
 - https://www.youtube.com/watch?v=US8QG9I1XW0
 - https://github.com/DrBoolean/mostly-adequate-guide
