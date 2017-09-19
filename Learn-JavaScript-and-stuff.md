@@ -59,6 +59,7 @@
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://www.restapitutorial.com/
 - http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
+- http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
 
 ## Styling
 - https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc
