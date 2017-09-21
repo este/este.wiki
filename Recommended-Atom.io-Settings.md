@@ -25,7 +25,8 @@ atom-text-editor {
 // Disable code folding margin
 atom-text-editor .gutter .line-number .icon-right {
   display: none;
-}```
+}
+```
 
 Nuclide Settings
 
