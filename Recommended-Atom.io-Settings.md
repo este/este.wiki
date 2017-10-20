@@ -1,6 +1,6 @@
 Recommended packages
 
-- prettier, enable format on save
+- prettier, enable format on save, single quotes, trailing comma all
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
 - language-babel
