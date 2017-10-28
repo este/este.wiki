@@ -6,6 +6,7 @@ Recommended packages
 - language-babel
 - highlight-selected
 - autocomplete-paths
+- language-graphql
 
 Settings
 
