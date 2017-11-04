@@ -8,17 +8,20 @@ Recommended packages
 - autocomplete-paths
 - language-graphql
 
-Settings
+Recommended settings
 
-- for macOS, use monaco, 16, enable scroll past end, hide line numbers
-- you can indent code via https://discuss.atom.io/t/please-add-padding-to-the-gutter-line-number/14324 
-- hide title bar
+- Font Size 16, enable scroll past end, hide line numbers
+- For MacOS, Font Family: monaco, Title bar: custom
 - http://jamesgecko.com/disable-code-folding-in-atom/
 
 ```css
 atom-text-editor {
   // I don't know why it's not default.
   -webkit-font-smoothing: antialiased;
+}
+// Hide weird current line boxes.
+atom-text-editor.editor .gutter .line-number {
+  display: none;
 }
 ```
 
