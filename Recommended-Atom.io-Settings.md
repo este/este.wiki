@@ -10,9 +10,11 @@ Recommended packages
 
 Recommended settings
 
-- Font Size 16, enable scroll past end, hide line numbers
+- Font Size 16, Enable scroll past end, Hide line numbers
 - For MacOS, Font Family: monaco, Title bar: custom
 - http://jamesgecko.com/disable-code-folding-in-atom/
+
+Alternate theme: http://citylights.xyz/
 
 ```css
 atom-text-editor {
