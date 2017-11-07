@@ -26,6 +26,7 @@
 - https://tech.evojam.com/2016/03/21/practical-intro-to-monads-in-javascript-either/
 - https://github.com/ramda/ramda/wiki/What-Function-Should-I-Use%3F
 - https://github.com/ramda/ramda/wiki/Cookbook
+- https://functional.works-hub.com/blog/Functional-Programming-Jargon 
 
 ## Reactive Programming
 
