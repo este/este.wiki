@@ -27,6 +27,7 @@
 - https://github.com/ramda/ramda/wiki/What-Function-Should-I-Use%3F
 - https://github.com/ramda/ramda/wiki/Cookbook
 - https://functional.works-hub.com/blog/Functional-Programming-Jargon 
+- http://fsharpforfunandprofit.com/posts/designing-with-types-making-illegal-states-unrepresentable/
 
 ## Reactive Programming
 
