@@ -21,8 +21,9 @@ atom-text-editor {
   // I don't know why it's not default.
   -webkit-font-smoothing: antialiased;
 }
-// Hide weird current line boxes.
+
 atom-text-editor.editor .gutter .line-number {
+  // Hide folding.
   display: none;
 }
 ```
