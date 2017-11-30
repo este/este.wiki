@@ -3,7 +3,7 @@ Recommended packages
 - prettier, enable format on save, single quotes, trailing comma all
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
-- language-babel
+- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
 - highlight-selected
 - autocomplete-paths
 - language-graphql
@@ -30,8 +30,4 @@ atom-text-editor.editor .gutter .line-number {
 
 https://ide.atom.io settings
 
-- Enable flow-bin to use local flow instead of the global
-
-Tips
-
-- type `log` then press tab. Yep, no more typing console.log
+- Add ide-flowtype, enable flow-bin to use local flow instead of the global
