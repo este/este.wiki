@@ -1,9 +1,9 @@
 Recommended packages
 
+- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
 - prettier, enable format on save, single quotes, trailing comma all
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
-- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
 - highlight-selected
 - autocomplete-paths
 - language-graphql
