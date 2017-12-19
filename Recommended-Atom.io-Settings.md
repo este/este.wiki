@@ -28,6 +28,5 @@ atom-text-editor.editor .gutter .line-number {
 }
 ```
 
-https://ide.atom.io settings
-
-- Add ide-flowtype, enable flow-bin to use local flow instead of the global
+For Flow use nuclide.io or ide.atom.io with ide-flowtype.
+Remember to enable flow-bin to use local flow instead of the global.
