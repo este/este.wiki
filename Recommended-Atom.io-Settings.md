@@ -1,7 +1,7 @@
 Recommended packages
 
-- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
-- prettier, enable format on save, single quotes, trailing comma all
+- language-babel: https://github.com/zeit/styled-jsx#syntax-highlighting
+- prettier: install requested dependencies, restart Atom, install updates, enable format on save
 - editorconfig
 - sort-lines, use `Sort Lines: Natural`
 - highlight-selected
