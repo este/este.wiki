@@ -3,7 +3,6 @@ Recommended packages
 - language-babel: https://github.com/zeit/styled-jsx#syntax-highlighting
 - prettier: install requested dependencies, restart Atom, install updates, enable format on save
 - editorconfig
-- sort-lines, use `Sort Lines: Natural`
 - highlight-selected
 - autocomplete-paths
 - language-graphql
