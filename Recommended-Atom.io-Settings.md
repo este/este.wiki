@@ -30,3 +30,5 @@ atom-text-editor.editor .gutter .line-number {
 
 For Flow use nuclide.io or ide.atom.io with ide-flowtype.
 Remember to enable flow-bin to use local flow instead of the global.
+
+I recommend nuclide.io because it works in Windows and supports GraphQL.
