@@ -3,14 +3,14 @@ Recommended packages
 - language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
 - prettier; install requested dependencies, restart Atom, install updates, enable format on save
 - editorconfig
-- nuclide; enable Nuclide-flow / Use the Flow binary..., TODO: Zrusit ty sracky.
+- nuclide; Nuclide-flow - enable Use the Flow binary, Nuclide-file-tree - disable Show open files and Show uncommited changes
 - highlight-selected
 - autocomplete-paths
 - language-graphql, proc? nuclide to ma
 
 Recommended settings
 
-- Core; set Title bar: custom for macOS 
+- Core; for macOS, set Title bar to custom 
 - Editor; set Font Size 18, enable Scroll Past End, disable Show Line Numbers
 
 Alternate theme: http://citylights.xyz/
@@ -27,4 +27,4 @@ atom-text-editor.editor .gutter .line-number .icon-right {
 }
 ```
 
-As for ide.atom.io with ide-flowtype; It's fine, but does not work in Windows and does not support GraphQL.
+As for ide.atom.io with ide-flowtype, it's fine, but does not work with Windows and does not support GraphQL.
