@@ -1,17 +1,17 @@
 Recommended packages
 
-- language-babel: https://github.com/zeit/styled-jsx#syntax-highlighting
-- prettier: install requested dependencies, restart Atom, install updates, enable format on save
+- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
+- prettier; install requested dependencies, restart Atom, install updates, enable format on save
 - editorconfig
+- nuclide; enable Nuclide-flow / Use the Flow binary..., TODO: Zrusit ty sracky.
 - highlight-selected
 - autocomplete-paths
-- language-graphql
+- language-graphql, proc? nuclide to ma
 
 Recommended settings
 
-- Font Size 16, Enable scroll past end, Hide line numbers
-- For MacOS, Font Family: monaco, Title bar: custom
-- http://jamesgecko.com/disable-code-folding-in-atom/
+- Core; set Title bar: custom for macOS 
+- Editor; set Font Size 18, enable Scroll Past End, disable Show Line Numbers
 
 Alternate theme: http://citylights.xyz/
 
@@ -21,13 +21,10 @@ atom-text-editor {
   -webkit-font-smoothing: antialiased;
 }
 
-atom-text-editor.editor .gutter .line-number {
-  // Hide folding.
+atom-text-editor.editor .gutter .line-number .icon-right {
+  // https://jamesgecko.com/disable-code-folding-in-atom/
   display: none;
 }
 ```
 
-For Flow use nuclide.io or ide.atom.io with ide-flowtype.
-Remember to enable flow-bin to use local flow instead of the global.
-
-I recommend nuclide.io because it works in Windows and supports GraphQL.
+As for ide.atom.io with ide-flowtype; It's fine, but does not work in Windows and does not support GraphQL.
