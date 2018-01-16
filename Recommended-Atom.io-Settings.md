@@ -1,7 +1,7 @@
 Recommended packages
 
 - language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
-- prettier; install requested dependencies, restart Atom, install updates, enable Format Filen on Save, exclude package.json (because it wrap lines)
+- prettier; install requested dependencies, restart Atom, install updates, enable Format Filen on Save
 - editorconfig
 - nuclide; Nuclide-flow - enable Use the Flow binary, Nuclide-file-tree - disable Show open files and Show uncommited changes
 - highlight-selected
