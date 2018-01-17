@@ -5,7 +5,6 @@ Recommended packages
 - editorconfig
 - nuclide; Nuclide-flow - enable Use the Flow binary, Nuclide-file-tree - disable Show open files and Show uncommited changes
 - highlight-selected
-- autocomplete-paths
 - language-graphql
 
 Recommended settings
