@@ -1,16 +1,22 @@
-Recommended packages
+Recommended packages:
 
-- language-babel; https://github.com/zeit/styled-jsx#syntax-highlighting
-- prettier; install requested dependencies, restart Atom, install updates, enable Format Files on Save
+- language-babel
+  - https://github.com/zeit/styled-jsx#syntax-highlighting
+- nuclide
+  - Nuclide-file-tree; disable Show open files and Show uncommited changes
+  - Nuclide-flow; enable Use the Flow binary...
+- prettier-atom
+  - Install (linter) dependency? Never.
 - editorconfig
-- nuclide; Nuclide-flow - enable Use the Flow binary, Nuclide-file-tree - disable Show open files and Show uncommited changes
 - highlight-selected
 - language-graphql
 
-Recommended settings
+Recommended settings:
 
-- Core; for macOS, set Title bar to custom 
-- Editor; set Font Size 18, enable Scroll Past End, disable Show Line Numbers
+- Core
+  - for macOS, set Title bar to custom 
+- Editor
+  - set Font Size 18, enable Scroll Past End, disable Show Line Numbers
 
 Alternate theme: http://citylights.xyz/
 
