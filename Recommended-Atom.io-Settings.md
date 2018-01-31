@@ -7,6 +7,7 @@ Recommended packages:
   - Nuclide-flow; enable Use the Flow binary...
 - prettier-atom
   - Install (linter) dependency? Never.
+  - Enable Format on Save
 - editorconfig
 - highlight-selected
 - language-graphql
