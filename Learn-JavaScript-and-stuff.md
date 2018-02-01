@@ -61,6 +61,7 @@
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
 - https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
+- https://www.saltycrane.com/flow-type-cheat-sheet/latest/
 
 ## Styling
 - https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc
