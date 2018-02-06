@@ -5,7 +5,8 @@ Recommended packages:
 - nuclide
   - Nuclide-file-tree; disable Show open files and Show uncommited changes
   - Nuclide-flow; enable Use the Flow binary...
-- prettier-atom
+  - Enable 'Automatically show and hide diagnostics panel' in diagnostics panel
+ - prettier-atom
   - Install (linter) dependency? Never.
   - Enable Format on Save
 - editorconfig
