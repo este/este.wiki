@@ -10,7 +10,6 @@ Recommended packages:
   - Enable Format on Save
 - editorconfig
 - highlight-selected
-- language-graphql
 
 Recommended settings:
 
