@@ -2,6 +2,7 @@ Recommended packages:
 
 - language-babel
   - https://github.com/zeit/styled-jsx#syntax-highlighting
+- language-graphql
 - nuclide
   - Nuclide-file-tree; disable Show open files and Show uncommited changes
   - Nuclide-flow; enable Use the Flow binary...
