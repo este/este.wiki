@@ -37,3 +37,5 @@ atom-text-editor.editor .gutter .line-number .icon-right {
 As for ide.atom.io with ide-flowtype, it's fine, but does not work with Windows and does not support GraphQL.
 
 If something does not work, then https://discuss.atom.io/t/how-to-completely-uninstall-atom-for-mac/9084/16 and install it again.
+
+And don't forget to install Chrome react-developer-tools and Relay DevTools.
