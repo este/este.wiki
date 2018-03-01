@@ -31,20 +31,10 @@
 
 ## Reactive Programming
 
-- https://medium.com/@benlesh/promise-cancellation-is-dead-long-live-promise-cancellation-c6601f1f5082
-- http://reactivex.io/rxjs/
-- https://www.learnrxjs.io/
-- https://redux-observable.js.org
-- http://paqmind.com/posts/rxjs-error-and-completed-events-demystified/
 - The introduction to Reactive Programming you've been missing https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+- https://medium.com/@benlesh/promise-cancellation-is-dead-long-live-promise-cancellation-c6601f1f5082
+- https://www.learnrxjs.io/
 - https://medium.com/@benlesh/learning-observable-by-building-observable-d5da57405d87
-- https://medium.com/@benlesh/rxjs-dont-unsubscribe-6753ed4fda87
-- https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339
-- https://taylorhakes.com/posts/improve-redux-with-redux-observable/
-- http://www.robinwieruch.de/redux-observable-rxjs/
-- https://www.sitepoint.com/rxjs-functions-with-examples/
-- https://xgrommx.github.io/rx-book/content/getting_started_with_rxjs/creating_and_querying_observable_sequences/error_handling.html
-- https://medium.com/kevin-salters-blog/writing-epic-unit-tests-bd85f05685b#.6haigcufs
 
 ## Languages
 
@@ -54,20 +44,18 @@
 ## Testing
 
 - http://misko.hevery.com/code-reviewers-guide/flaw-brittle-global-state-singletons/
-- http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
 - http://misko.hevery.com/2008/08/17/singletons-are-pathological-liars
+- http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
+- https://facebook.github.io/jest/
 
-## Other
+## Flexbox
 
-- http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
-- http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
-- https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
-- https://www.saltycrane.com/flow-type-cheat-sheet/latest/
-
-## Styling
-
-- https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc
 - https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6
+
+## Flow
+
+- https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
+- https://flow.org/
 
 ## GraphQL
 
@@ -75,3 +63,9 @@
 - https://facebook.github.io/relay/
 - https://www.prismagraphql.com/
 - https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
+
+## Other
+
+- http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
+- http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
+
