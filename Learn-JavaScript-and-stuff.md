@@ -58,11 +58,20 @@
 - http://misko.hevery.com/2008/08/17/singletons-are-pathological-liars
 
 ## Other
+
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
 - https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
 - https://www.saltycrane.com/flow-type-cheat-sheet/latest/
 
 ## Styling
+
 - https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc
 - https://medium.com/@yoniweisbrod/a-mini-course-on-react-native-flexbox-2832a1ccc6
+
+## GraphQL
+
+- http://graphql.org/
+- https://facebook.github.io/relay/
+- https://www.prismagraphql.com/
+- https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
