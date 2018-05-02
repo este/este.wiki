@@ -57,13 +57,6 @@
 - https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
 - https://flow.org/
 
-## GraphQL
-
-- http://graphql.org/
-- https://facebook.github.io/relay/
-- https://www.prismagraphql.com/
-- https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
-
 ## Other
 
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
