@@ -1,0 +1,5 @@
+- http://graphql.org/
+- https://facebook.github.io/relay/
+- https://www.prismagraphql.com/
+- https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
+- https://techblog.commercetools.com/modeling-graphql-mutations-52d4369f73b1
