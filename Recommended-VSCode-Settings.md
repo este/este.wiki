@@ -6,7 +6,7 @@ Install:
 - Prettier
 - Graphql For VSCode
 
-Disable built-in JavaScript and TypeScript extensions (https://code.visualstudio.com/updates/v1_21#_extensions) to have only Flow hints.
+Disable built-in JavaScript and TypeScript extensions (https://code.visualstudio.com/updates/v1_21#_extensions) to show Flow hints only.
 
 ```json
 {
