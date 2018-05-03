@@ -25,9 +25,9 @@ Install:
     "typescript.validate.enable": false,
     "window.zoomLevel": 0,
     "workbench.activityBar.visible": false,
+    "workbench.editor.showIcons": false,
     "workbench.fontAliasing": "antialiased",
     "workbench.iconTheme": null,
-    "workbench.editor.showIcons": false,
     "workbench.statusBar.visible": false,
 }
 ```
