@@ -6,6 +6,8 @@ Install:
 - Prettier
 - Graphql For VSCode
 
+Disable built-in JavaScript and TypeScript extensions (https://code.visualstudio.com/updates/v1_21#_extensions).
+
 ```json
 {
   "editor.folding": false,
