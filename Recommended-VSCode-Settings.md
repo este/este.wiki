@@ -4,6 +4,7 @@ Install:
 - Editor Config
 - Flow Language Support
 - Prettier
+- Graphql For VSCode
 
 ```json
 {
