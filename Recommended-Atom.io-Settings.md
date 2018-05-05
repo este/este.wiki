@@ -32,6 +32,13 @@ atom-text-editor.editor .gutter .line-number .icon-right {
   // https://jamesgecko.com/disable-code-folding-in-atom/
   display: none;
 }
+
+// disable highlight focused line
+.editor.is-focused {
+  .line.cursor-line {
+    background: transparent;
+  }
+}
 ```
 
 As for ide.atom.io with ide-flowtype, it's fine, but does not work with Windows and does not support GraphQL.
