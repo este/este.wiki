@@ -1,4 +1,5 @@
 - http://graphql.org
+- http://graphql.org/learn/best-practices
 - https://facebook.github.io/relay
 - https://www.prisma.io
 - https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
