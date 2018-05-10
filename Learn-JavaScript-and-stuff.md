@@ -55,6 +55,7 @@
 ## Flow
 
 - https://medium.com/@gcanti/slaying-a-ui-antipattern-with-flow-5eed0cfb627b
+- https://www.saltycrane.com/flow-type-cheat-sheet/latest/
 - https://flow.org/
 
 ## Other
