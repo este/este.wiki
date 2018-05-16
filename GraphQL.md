@@ -4,3 +4,4 @@
 - https://medium.com/@calebmer/when-to-use-graphql-non-null-fields-4059337f6fc8
 - https://dev-blog.apollodata.com/designing-graphql-mutations-e09de826ed97
 - https://www.prisma.io
+- https://itnext.io/the-definitive-guide-to-handling-graphql-errors-e0c58b52b5e1
