@@ -12,6 +12,7 @@ Recommended packages:
   - Enable Format on Save
 - editorconfig
 - highlight-selected
+- sort-lines (for OCD people)
 
 Recommended settings:
 
