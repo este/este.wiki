@@ -1,3 +1,6 @@
+I still prefer Atom because with Nuclide it has better Flow support. It shows `[1]: components/Foo.js:34`.
+Maybe, I will switch to VSCode after switch to ReasonML.
+
 Install: 
 
 - Babel JavaScript
