@@ -21,7 +21,7 @@ Recommended settings:
 - Editor
   - set Font Size 18, enable Scroll Past End, disable Show Line Numbers
 
-Alternate theme: http://citylights.xyz/
+Alternate theme: http://citylights.xyz/ (I prefer One Dark + City Lights syntax) 
 
 ```css
 atom-text-editor {
