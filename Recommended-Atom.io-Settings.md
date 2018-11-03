@@ -29,11 +29,6 @@ atom-text-editor {
   -webkit-font-smoothing: antialiased;
 }
 
-atom-text-editor.editor .gutter .line-number .icon-right {
-  // https://jamesgecko.com/disable-code-folding-in-atom/
-  display: none;
-}
-
 // disable highlight focused line
 .editor.is-focused {
   .line.cursor-line {
