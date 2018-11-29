@@ -21,7 +21,8 @@ Settings:
     "editor.tabSize": 2,
     "explorer.confirmDragAndDrop": false,
     "editor.formatOnSave": true
-}```
+}
+```
 
 DEPRECATED:
 
