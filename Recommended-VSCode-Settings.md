@@ -1,5 +1,29 @@
-OUTDATED.
+Extensions:
 
+- Prettier - Code formatter
+- Editorconfig
+
+Settings:
+
+```json
+{
+    "workbench.startupEditor": "newUntitledFile",
+    "workbench.statusBar.feedback.visible": false,
+    "editor.fontSize": 20,
+    "editor.lineNumbers": "off",
+    "editor.renderIndentGuides": false,
+    "workbench.fontAliasing": "antialiased",
+    "editor.minimap.enabled": false,
+    "editor.renderLineHighlight": "none",
+    "editor.folding": false,
+    "workbench.editor.showIcons": false,
+    "explorer.openEditors.visible": 0,
+    "editor.tabSize": 2,
+    "explorer.confirmDragAndDrop": false,
+    "editor.formatOnSave": true
+}```
+
+DEPRECATED:
 
 I still prefer Atom because with Nuclide it has better Flow support. It shows `[1]: components/Foo.js:34`.
 Maybe, I will switch to VSCode after switch to ReasonML.
