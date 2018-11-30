@@ -23,7 +23,8 @@ Settings:
     "editor.formatOnSave": true,
     "explorer.confirmDelete": false,
     "workbench.statusBar.visible": false,
-    "workbench.activityBar.visible": false
+    "workbench.activityBar.visible": false,
+    "workbench.iconTheme": null
 }
 ```
 
