@@ -22,7 +22,8 @@ Settings:
     "explorer.confirmDragAndDrop": false,
     "editor.formatOnSave": true,
     "explorer.confirmDelete": false,
-    "workbench.statusBar.visible": false
+    "workbench.statusBar.visible": false,
+    "workbench.activityBar.visible": false
 }
 ```
 
