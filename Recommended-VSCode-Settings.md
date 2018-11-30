@@ -22,11 +22,12 @@ Settings:
     "explorer.confirmDragAndDrop": false,
     "editor.formatOnSave": true,
     "explorer.confirmDelete": false,
-    "workbench.statusBar.visible": false,
     "workbench.activityBar.visible": false,
     "workbench.iconTheme": null,
     "editor.occurrencesHighlight": false,
-    "editor.matchBrackets": false
+    "editor.matchBrackets": false,
+    "workbench.statusBar.visible": false,
+    "window.zoomLevel": 0
 }
 ```
 
