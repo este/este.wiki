@@ -2,6 +2,7 @@ Extensions:
 
 - Prettier - Code formatter
 - Editorconfig
+- TSLint
 
 Settings:
 
