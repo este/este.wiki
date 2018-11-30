@@ -24,7 +24,9 @@ Settings:
     "explorer.confirmDelete": false,
     "workbench.statusBar.visible": false,
     "workbench.activityBar.visible": false,
-    "workbench.iconTheme": null
+    "workbench.iconTheme": null,
+    "editor.occurrencesHighlight": false,
+    "editor.matchBrackets": false
 }
 ```
 
