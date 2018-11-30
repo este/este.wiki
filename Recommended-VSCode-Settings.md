@@ -20,7 +20,9 @@ Settings:
     "explorer.openEditors.visible": 0,
     "editor.tabSize": 2,
     "explorer.confirmDragAndDrop": false,
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
+    "explorer.confirmDelete": false,
+    "workbench.statusBar.visible": false
 }
 ```
 
