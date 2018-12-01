@@ -22,13 +22,13 @@ Settings:
   "explorer.confirmDragAndDrop": false,
   "editor.formatOnSave": true,
   "explorer.confirmDelete": false,
-  "workbench.activityBar.visible": false,
   "workbench.iconTheme": null,
   "editor.occurrencesHighlight": false,
   "editor.matchBrackets": false,
   "workbench.statusBar.visible": false,
   "window.zoomLevel": 0,
   "editor.hideCursorInOverviewRuler": true,
-  "git.enabled": false
+  "git.enabled": false,
+  "workbench.activityBar.visible": false
 }
 ```
