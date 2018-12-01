@@ -29,7 +29,8 @@ Settings:
   "editor.matchBrackets": false,
   "workbench.statusBar.visible": false,
   "window.zoomLevel": 0,
-  "editor.hideCursorInOverviewRuler": true
+  "editor.hideCursorInOverviewRuler": true,
+  "git.enabled": false
 }
 ```
 
