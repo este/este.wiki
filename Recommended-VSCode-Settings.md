@@ -25,11 +25,13 @@ Settings:
   "workbench.iconTheme": null,
   "editor.occurrencesHighlight": false,
   "editor.matchBrackets": false,
-  "workbench.statusBar.visible": false,
   "window.zoomLevel": 0,
   "editor.hideCursorInOverviewRuler": true,
   "git.enabled": false,
-  "workbench.activityBar.visible": false
+  "workbench.activityBar.visible": false,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "workbench.statusBar.visible": false,
+  "explorer.autoReveal": false
 }
 ```
 
