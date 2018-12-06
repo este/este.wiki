@@ -8,30 +8,34 @@ Settings:
 
 ```json
 {
-  "workbench.startupEditor": "newUntitledFile",
-  "workbench.statusBar.feedback.visible": false,
-  "editor.fontSize": 20,
-  "editor.lineNumbers": "off",
-  "editor.renderIndentGuides": false,
-  "editor.minimap.enabled": false,
-  "editor.renderLineHighlight": "none",
   "editor.folding": false,
-  "workbench.editor.showIcons": false,
-  "explorer.openEditors.visible": 0,
-  "editor.tabSize": 2,
-  "explorer.confirmDragAndDrop": false,
+  "editor.fontSize": 20,
   "editor.formatOnSave": true,
-  "explorer.confirmDelete": false,
-  "workbench.iconTheme": null,
-  "editor.occurrencesHighlight": false,
-  "editor.matchBrackets": false,
-  "window.zoomLevel": 0,
   "editor.hideCursorInOverviewRuler": true,
+  "editor.lineNumbers": "off",
+  "editor.matchBrackets": false,
+  "editor.minimap.enabled": false,
+  "editor.occurrencesHighlight": false,
+  "editor.renderIndentGuides": false,
+  "editor.renderLineHighlight": "none",
+  "editor.tabSize": 2,
+  "explorer.autoReveal": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.openEditors.visible": 0,
   "git.enabled": false,
-  "workbench.activityBar.visible": false,
   "typescript.updateImportsOnFileMove.enabled": "always",
-  "workbench.statusBar.visible": false,
-  "explorer.autoReveal": false
+  "window.zoomLevel": 0,
+  "workbench.activityBar.visible": false,
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#303030",
+    "statusBar.noFolderBackground": "#222225",
+    "statusBar.debuggingBackground": "#511f1f"
+  },
+  "workbench.editor.showIcons": false,
+  "workbench.iconTheme": null,
+  "workbench.startupEditor": "newUntitledFile",
+  "workbench.statusBar.feedback.visible": false
 }
 ```
 
