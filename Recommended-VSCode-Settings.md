@@ -35,7 +35,8 @@ Settings:
   "workbench.editor.showIcons": false,
   "workbench.iconTheme": null,
   "workbench.startupEditor": "newUntitledFile",
-  "workbench.statusBar.feedback.visible": false
+  "workbench.statusBar.feedback.visible": false,
+  "typescript.tsdk": "./node_modules/typescript/lib"
 }
 ```
 
