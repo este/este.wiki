@@ -1,8 +1,9 @@
 Extensions:
 
-- Prettier - Code formatter
+- Prettier
 - Editorconfig
 - TSLint
+- vscode-graphql
 
 Settings:
 
