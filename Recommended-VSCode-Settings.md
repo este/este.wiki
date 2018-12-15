@@ -37,7 +37,8 @@ Settings:
   "workbench.iconTheme": null,
   "workbench.startupEditor": "newUntitledFile",
   "workbench.statusBar.feedback.visible": false,
-  "typescript.tsdk": "./node_modules/typescript/lib"
+  "breadcrumbs.enabled": false,
+  "emmet.showExpandedAbbreviation": "never"
 }
 ```
 
