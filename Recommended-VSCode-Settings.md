@@ -4,7 +4,6 @@ Extensions:
 - Editorconfig
 - TSLint
 - vscode-graphql
-- Eslint (eslint-plugin-react-hooks)
 
 Settings:
 
