@@ -35,17 +35,12 @@ Settings:
   "typescript.updateImportsOnFileMove.enabled": "always",
   "window.zoomLevel": 0,
   "workbench.activityBar.visible": false,
-  "workbench.colorCustomizations": {
-    "statusBar.background": "#303030",
-    "statusBar.noFolderBackground": "#222225",
-    "statusBar.debuggingBackground": "#511f1f"
-  },
   "workbench.editor.showIcons": false,
   "workbench.iconTheme": null,
   "workbench.startupEditor": "newUntitledFile",
   "workbench.statusBar.feedback.visible": false,
-  "breadcrumbs.enabled": false,
-  "emmet.showExpandedAbbreviation": "never"
+  "emmet.showExpandedAbbreviation": "never",
+  "workbench.colorTheme": "Kimbie Dark"
 }
 ```
 
