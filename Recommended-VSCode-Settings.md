@@ -5,6 +5,13 @@ Extensions:
 - TSLint
 - vscode-graphql
 
+Some useful (new for me) keyboard shortcuts:
+- fn f2; rename
+- shift ctrl r; refactor
+- cmd t; find symbol 
+- ctrl j; delete right
+- cmd j; toggle panel with errors and warnings
+
 Settings:
 
 ```json
