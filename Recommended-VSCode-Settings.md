@@ -40,7 +40,8 @@ Settings:
   "workbench.startupEditor": "newUntitledFile",
   "workbench.statusBar.feedback.visible": false,
   "emmet.showExpandedAbbreviation": "never",
-  "workbench.colorTheme": "Kimbie Dark"
+  "workbench.colorTheme": "Kimbie Dark",
+  "breadcrumbs.enabled": true
 }
 ```
 
