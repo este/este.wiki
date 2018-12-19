@@ -3,7 +3,7 @@ Extensions:
 - Prettier
 - Editorconfig
 - TSLint
-- vscode-graphql does not work, use https://github.com/kumarharsh/graphql-for-vscode instead
+- vscode-graphql does not work, use alternative https://github.com/prisma/vscode-graphql/issues/94
 
 Some useful (new for me) keyboard shortcuts:
 - fn f2; rename
