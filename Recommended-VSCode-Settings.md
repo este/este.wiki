@@ -5,12 +5,16 @@ Extensions:
 - TSLint
 - vscode-graphql does not work, use alternative https://github.com/prisma/vscode-graphql/issues/94
 
-Some useful (new for me) keyboard shortcuts:
-- fn f2; rename
-- shift ctrl r; refactor
-- cmd t; find symbol 
-- ctrl j; delete right
-- cmd j; toggle panel with errors and warnings
+Some useful keyboard shortcuts:
+
+- rename: f2
+- peek references: shift f12
+- refactor: shift ctrl r
+- find symbol: cmd t
+- delete right: ctrl j
+- toggle panel: cmd j
+- breadcrumbs (AST code navigation): cmd shift .
+
 
 Settings:
 
