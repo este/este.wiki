@@ -1,6 +1,6 @@
 ## Functional programming
 
-- [github.com/DrBoolean/mostly-adequate-guide](https://github.com/DrBoolean/mostly-adequate-guide)
+- https://github.com/DrBoolean/mostly-adequate-guide
 - [Functional programming design patterns by Scott Wlaschin](https://vimeo.com/113588389)
 - [Functional architecture - The pits of success - Mark Seemann](https://vimeo.com/180287057)
 - http://blog.ploeh.dk/2015/04/13/less-is-more-language-features/
