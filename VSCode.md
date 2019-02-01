@@ -3,7 +3,6 @@ Extensions:
 - Prettier
 - Editorconfig
 - TSLint
-- vscode-graphql does not work, use alternative https://github.com/prisma/vscode-graphql/issues/94
 - Todo Tree
 
 Some useful keyboard shortcuts:
