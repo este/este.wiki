@@ -4,6 +4,7 @@ Extensions:
 - Editorconfig
 - TSLint
 - Todo Tree
+- GraphQL for VSCode
 
 Some useful keyboard shortcuts:
 
