@@ -1,7 +1,6 @@
 Extensions:
 
 - Prettier
-- Editorconfig
 - TSLint
 - Todo Tree
 - GraphQL for VSCode
