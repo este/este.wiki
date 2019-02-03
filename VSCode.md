@@ -3,7 +3,7 @@ Extensions:
 - Prettier
 - TSLint
 - Todo Tree
-- GraphQL for VSCode
+- GraphQL (Prisma)
 
 Some useful keyboard shortcuts:
 
