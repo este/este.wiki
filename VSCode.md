@@ -1,7 +1,7 @@
 Extensions:
 
 - Prettier
-- TSLint
+- ESLint
 - Todo Tree
 - GraphQL (Prisma)
 
