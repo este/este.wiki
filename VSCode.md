@@ -1,7 +1,13 @@
 Extensions:
 
 - Prettier
-- ESLint (Add to settings: "eslint.validate": ["typescript", "typescriptreact"])
+- ESLint. Add to settings
+```
+"eslint.validate": [
+    { "language": "typescript", "autoFix": true },
+    { "language": "typescriptreact", "autoFix": true }
+  ],
+```
 - Todo Tree
 - GraphQL (Prisma)
 
