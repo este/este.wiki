@@ -9,6 +9,7 @@ Extensions:
   ],
 ```
 - Todo Tree
+- Clipboard History
 - GraphQL (Prisma)
 
 Some useful keyboard shortcuts:
