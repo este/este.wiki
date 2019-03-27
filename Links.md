@@ -16,6 +16,3 @@
 - http://blog.ploeh.dk/2015/11/13/null-has-no-type-but-maybe-has/
 - http://blog.ploeh.dk/2016/11/28/easy-domain-modelling-with-types/
 
-## Other
-
-- https://medium.com/meshstudio/continuous-integration-with-circleci-and-nodejs-44c3cf0074a0
