@@ -55,8 +55,3 @@ Settings:
   "breadcrumbs.enabled": true
 }
 ```
-
-Keyboard Shortcuts
-
-- cmd 1, cmd 2 for tab switching aka openEditorAtIndex
-- redo to cmd y
