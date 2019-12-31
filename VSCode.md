@@ -2,15 +2,6 @@ Extensions:
 
 - Prettier
 - ESLint. Add to settings
-```
-"eslint.validate": [
-    { "language": "typescript", "autoFix": true },
-    { "language": "typescriptreact", "autoFix": true }
-  ],
-```
-- Todo Tree
-- Clipboard History
-- GraphQL (Prisma)
 
 Some useful keyboard shortcuts:
 
@@ -22,17 +13,18 @@ Some useful keyboard shortcuts:
 - toggle panel: cmd j
 - breadcrumbs (AST code navigation): cmd shift .
 
-
 Settings:
 
 ```json
 {
   "editor.folding": false,
-  "editor.fontSize": 20,
-  "editor.formatOnSave": true,
+  "editor.fontSize": 19,
   "editor.hideCursorInOverviewRuler": true,
   "editor.lineNumbers": "off",
-  "editor.matchBrackets": false,
+  "editor.matchBrackets": "never",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true
+  },
   "editor.minimap.enabled": false,
   "editor.occurrencesHighlight": false,
   "editor.renderIndentGuides": false,
@@ -45,13 +37,19 @@ Settings:
   "git.enabled": false,
   "typescript.updateImportsOnFileMove.enabled": "always",
   "window.zoomLevel": 0,
-  "workbench.activityBar.visible": false,
   "workbench.editor.showIcons": false,
   "workbench.iconTheme": null,
   "workbench.startupEditor": "newUntitledFile",
   "workbench.statusBar.feedback.visible": false,
   "emmet.showExpandedAbbreviation": "never",
-  "workbench.colorTheme": "Kimbie Dark",
-  "breadcrumbs.enabled": true
+  "breadcrumbs.enabled": true,
+  "liveshare.featureSet": "insiders",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "zenMode.hideStatusBar": false,
+  "editor.formatOnSave": true,
+  "jest.enableCodeLens": false,
+  "workbench.activityBar.visible": false,
+  "workbench.statusBar.visible": false,
+  "workbench.colorTheme": "Kimbie Dark"
 }
 ```
